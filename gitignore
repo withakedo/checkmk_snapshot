@@ -1,0 +1,9 @@
+# Datenbank, Exporte und Zertifikate enthalten interne Daten
+*.db
+*.db-wal
+*.db-shm
+*.csv
+bericht_*.html
+*.pem
+*.crt
+__pycache__/
